@@ -1,0 +1,296 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      color: #ffffff;
+
+  }
+
+  body {
+      background-color: white;
+  }
+
+  .name-sty {
+      text-align: center;
+      color: #ca2c33;
+      font-size: 21px;
+      font-weight: 1000;
+      margin-top: 20px;
+      margin-bottom: 10px;
+  }
+
+  .content-sty {
+      width: 100%;
+      align-items: center;
+      display: flex;
+      height: 11vh;
+      justify-content: space-around;
+      background-color: #ca2c33;
+      margin-top: 10px;
+  }
+
+
+  .logo-sty {
+      width: 150px;
+  }
+
+  .banner-sty {
+      width: 100%;
+      height: 90%;
+  }
+
+  .list {
+
+      position: relative;
+      list-style: none;
+      font-size: 18px;
+      font-weight: 100;
+      font-family: sans-serif;
+      position: relative;
+
+      display: flex;
+      align-items: center;
+  }
+
+  .note-sty {
+      margin-right: 60px;
+  }
+
+  .but-sty {
+      width: 70px;
+      height: 30px;
+      border: none;
+      color: #ca2c33;
+      border-radius: 50px;
+  }
+
+  .title-sty {
+      font-size: 50px;
+      display: flex;
+      justify-content: center;
+      margin-top: 50px;
+      text-align: center;
+      color: black;
+  }
+
+  .subtitle-sty {
+      font-size: 17px;
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      color: black;
+  }
+
+  .parent-sty {
+      display: inline-flex;
+  }
+
+
+  .card1 {
+      height: 23vh;
+      margin: 25px;
+      margin-right: 20px;
+      margin-top: 12px;
+      border-radius: 12px;
+      width: 450px;
+      background-color: #ffffff;
+      padding: 2px;
+      border: 2px solid #ca2c33;
+  }
+
+  .card2 {
+      height: 23vh;
+      margin-left: 35%;
+      margin-top: 12px;
+      border-radius: 12px;
+      width: 480px;
+      background-color: #ffffff;
+      padding: 2px;
+      border: 2px solid #ca2c33;
+  }
+
+  .card1 img {
+      width: 23%;
+      height: 40%;
+      margin-top: 2px;
+  }
+
+  .card2 img {
+      width: 23%;
+      height: 40%;
+      margin-top: 2%;
+  }
+
+  .food-sty {
+      color: black;
+      margin-left: 2%;
+  }
+
+  .Works-sty {
+      font-size: 40px;
+      font-weight: 700;
+      color: black;
+      margin-top: 8%;
+      text-align: center;
+  }
+
+  .card-sty {
+      text-align: center;
+      display: inline-block;
+      justify-content: center;
+      margin-left: 10%;
+      margin-top: 30px;
+
+  }
+
+  .nav-sty {
+      font-size: 20px;
+      color: black;
+      text-align: center;
+  }
+
+  .sty {
+      font-size: 15px;
+      color: black;
+  }
+
+  .card-sty img {
+      width: 60%;
+  }
+
+  .Giftcard-sty img {
+      width: 90%;
+      margin-top: 63px;
+      margin-left: 8%;
+  }
+
+  .code-sty {
+      display: inline-flex;
+  }
+
+  .click-sty {
+      color: black;
+      font-size: 27px;
+      margin-right: 70%;
+      width: 300px;
+      height: 10vh;
+      margin-top: 30%;
+  }
+
+  .send-sty {
+      color: black;
+      font-size: 17px;
+      height: 20vh;
+      width: 500px;
+  }
+
+  .Explore-sty {
+      font-size: 18px;
+      width: 50%;
+      height: 9vh;
+      border-radius: 23px;
+      border: none;
+      background-color: #ca2c33;
+  }
+
+  .tree-sty {
+      width: 40%;
+      height: 45vh;
+      margin-left: 45%;
+      margin-right: 10px;
+  }
+
+  .time-sty {
+      background-color: #86050b;
+      width: 100%;
+      height: 65vh;
+      display: inline-flex;
+
+  }
+
+  .pay-sty {
+      font-size: 40px;
+      margin-top: 63px;
+  }
+
+
+  .e-sty {
+      font-size: 18px;
+      width: 35%;
+      height: 10vh;
+      border-radius: 23px;
+      border: none;
+      color: #ca2c33;
+      background-color: white;
+      margin-top: 20px;
+      margin-left: 20px;
+  }
+
+  .bomb-sty {
+      width: 30%;
+  }
+
+  .pro-sty {
+      width: 90%;
+      height: 55vh;
+      margin-top: 59px;
+  }
+
+  .phone-sty {
+      width: 100%;
+      height: 65vh;
+      background-color: #ffffff;
+      display: inline-flex;
+  }
+
+  .menu-sty {
+      color: black;
+      font-size: 30px;
+      margin-top: 15%;
+      margin-left: 8%;
+  }
+
+  .store-sty {
+      width: 13%;
+
+  }
+
+  .app-sty {
+      width: 13%;
+      margin-left: 70px;
+  }
+
+  .img1 {
+      width: 15%;
+      height: 65vh;
+      margin-left: 15%;
+      margin-top: 10%;
+  }
+
+  .img2 {
+      width: 25%;
+      margin-top: 10%;
+      height: 70vh;
+  }
+
+  .img3 {
+      width: 15%;
+      height: 65vh;
+      margin-top: 10%;
+      margin-right: 80px;
+  }
+
+  .list2 {
+      width: 100%;
+      display: flex;
+      height: 15vh;
+      gap: 1%;
+      background-color: black;
+      margin-top: 20%;
+  }
+
+  .about-sty {
+      margin-top: 3%;
+      align-items: center;
+      margin-left: 8%;
+  }

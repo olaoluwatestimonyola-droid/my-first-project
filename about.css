@@ -1,0 +1,242 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     color: #ffffff;
+
+ }
+
+ body {
+     background-color: white;
+ }
+
+ .name-sty {
+     text-align: center;
+     color: #ca2c33;
+     font-size: 21px;
+     font-weight: 1000;
+     margin-top: 20px;
+     margin-bottom: 10px;
+ }
+
+ .content-sty {
+     width: 100%;
+     align-items: center;
+     display: flex;
+     height: 11vh;
+     justify-content: space-around;
+     background-color: #ca2c33;
+     margin-top: 10px;
+ }
+
+
+ .logo-sty {
+     width: 150px;
+ }
+
+ .banner-sty {
+     width: 100%;
+     height: 90%;
+ }
+
+ .list {
+
+     position: relative;
+     list-style: none;
+     font-size: 18px;
+     font-weight: 100;
+     font-family: sans-serif;
+     position: relative;
+
+     display: flex;
+     align-items: center;
+ }
+
+ .note-sty {
+     margin-right: 60px;
+ }
+
+ .but-sty {
+     width: 70px;
+     height: 30px;
+     border: none;
+     color: #ca2c33;
+     border-radius: 50px;
+ }
+
+ .logo-sty {
+     width: 100%;
+ }
+
+ .us-sty {
+     margin-top: 10%;
+     font-size: 30px;
+     color: #ca2c33;
+     text-align: center;
+ }
+
+
+ .section-sty {
+     width: 800px;
+     height: 45vh;
+     padding: 1% 1% 1% 1%;
+     margin: auto;
+     /* background-color: rebeccapurple; */
+     display: flex;
+     gap: 20px;
+     overflow: scroll;
+     scrollbar-width: none;
+ }
+
+ .child1 {
+     min-width: 160px;
+     border-radius: 15px;
+     background-repeat: no-repeat;
+     background-image: url(about-1_1636668677.jpg);
+     background-size: cover;
+     border: 1px solid white;
+     position: relative;
+     transition: transform .2s ease;
+     transform: scale(1);
+ }
+
+ .child1 {
+     min-width: 160px;
+     border-radius: 15px;
+     background-repeat: no-repeat;
+     background-image: url(about-1_1636668677.jpg);
+     background-size: cover;
+     border: 1px solid white;
+     position: relative;
+     transition: transform .2s ease;
+     transform: scale(1);
+ }
+
+ .child2 {
+     min-width: 160px;
+     border-radius: 15px;
+     background-repeat: no-repeat;
+     background-image: url(about-8_1636717554.jpg);
+     background-size: cover;
+     border: 1px solid white;
+     position: relative;
+     transition: transform .2s ease;
+     transform: scale(1);
+ }
+
+ .child3 {
+     min-width: 160px;
+     border-radius: 15px;
+     background-repeat: no-repeat;
+     background-image: url(about-6_1636668678.jpg);
+     background-size: cover;
+     border: 1px solid white;
+     position: relative;
+     transition: transform .2s ease;
+     transform: scale(1);
+ }
+
+ .child5 {
+     min-width: 160px;
+     border-radius: 15px;
+     background-repeat: no-repeat;
+     background-image: url(about-5_1636668678.jpg);
+     background-size: cover;
+     border: 1px solid white;
+     position: relative;
+     transition: transform .2s ease;
+     transform: scale(1);
+ }
+
+ .child6 {
+     min-width: 160px;
+     border-radius: 15px;
+     background-repeat: no-repeat;
+     background-image: url(about-4_1636668678.jpg);
+     background-size: cover;
+     border: 1px solid white;
+     position: relative;
+     transition: transform .2s ease;
+     transform: scale(1);
+ }
+
+ .child7 {
+     min-width: 160px;
+     border-radius: 15px;
+     background-repeat: no-repeat;
+     background-image: url(about-3_1636668677.jpg);
+     background-size: cover;
+     border: 1px solid white;
+     position: relative;
+     transition: transform .2s ease;
+     transform: scale(1);
+ }
+
+ .child1:hover,
+ .child2:hover,
+ .child3:hover,
+ .child4:hover,
+ .child5:hover,
+ .child6:hover,
+ .child7:hover {
+     transform: scale(1.1);
+
+ }
+
+
+ .sky-sty {
+     margin-left: 30%;
+     display: inline-flex;
+     margin-top: 25px;
+ }
+
+ .lang-sty {
+     color: black;
+     font-size: 18px;
+     margin-left: 30%;
+ }
+
+ .ang-sty {
+     color: black;
+     font-size: 18px;
+     margin-left: 35%;
+ }
+.tes-sty{
+    text-align: center;
+    color: black;
+    font-size: 80%;
+}
+  .img1 {
+      width: 15%;
+      height: 65vh;
+      margin-left: 15%;
+      margin-top: 10%;
+  }
+
+  .img2 {
+      width: 25%;
+      margin-top: 10%;
+      height: 70vh;
+  }
+
+  .img3 {
+      width: 15%;
+      height: 65vh;
+      margin-top: 10%;
+      margin-right: 80px;
+  }
+
+  .list2 {
+      width: 100%;
+      display: flex;
+      height: 15vh;
+      gap: 1%;
+      background-color: black;
+      margin-top: 20%;
+  }
+
+  .about-sty {
+      margin-top: 3%;
+      align-items: center;
+      margin-left: 8%;
+  }

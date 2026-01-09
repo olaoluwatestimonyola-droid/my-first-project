@@ -1,0 +1,169 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      color: #ffffff;
+
+  }
+
+  body {
+      background-color: white;
+  }
+
+  .name-sty {
+      text-align: center;
+      color: #ca2c33;
+      font-size: 21px;
+      font-weight: 1000;
+      margin-top: 20px;
+      margin-bottom: 10px;
+  }
+
+  .content-sty {
+      width: 100%;
+      align-items: center;
+      display: flex;
+      height: 11vh;
+      justify-content: space-around;
+      background-color: #ca2c33;
+      margin-top: 10px;
+  }
+
+
+  .logo-sty {
+      width: 150px;
+  }
+
+  .banner-sty {
+      width: 100%;
+      height: 90%;
+  }
+
+  .list {
+
+      position: relative;
+      list-style: none;
+      font-size: 18px;
+      font-weight: 100;
+      font-family: sans-serif;
+      position: relative;
+
+      display: flex;
+      align-items: center;
+  }
+
+  .note-sty {
+      margin-right: 60px;
+  }
+
+  .but-sty {
+      width: 70px;
+      height: 30px;
+      border: none;
+      color: #ca2c33;
+      border-radius: 50px;
+  }
+
+  .shot-sty {
+      width: 100%;
+      height: 90vh;
+  }
+
+  .ask-sty {
+      color: #ca2c33;
+      margin-top: 5%;
+      text-align: center;
+      font-size: 40px;
+  }
+
+  .parent-note {
+      width: 75%;
+      margin: auto;
+      text-align: center;
+      background-color: white;
+      margin-bottom: 4px;
+
+  }
+
+  .btn-sty {
+      height: 15vh;
+      margin-top: 20px;
+      background-color: white;
+      cursor: pointer;
+      border: #ca2c33 solid 2px;
+      width: 100%;
+      padding-top: 30px;
+      padding-bottom: 30px;
+
+  }
+
+  .parent-seed {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      /* background-color: red; */
+      padding: 0 1% 0 2%;
+
+  }
+
+  .btn-sty:focus-within .watch-sty {
+      display: block;
+  }
+
+  .btn-sty:hover {
+      background-color: white;
+      cursor: pointer;
+  }
+
+  .note1,
+  .note2,
+  .note3,
+  .note4,
+  .note5,
+  .note6,
+  .note7,
+  .note8,
+  .note9,
+  .note10,
+  .note11 {
+      font-size: 20px;
+      font-weight: 400;
+      color: black;
+      border: #ca2c33;
+  }
+
+
+  .img1 {
+      width: 15%;
+      height: 65vh;
+      margin-left: 15%;
+      margin-top: 10%;
+  }
+
+  .img2 {
+      width: 25%;
+      margin-top: 10%;
+      height: 70vh;
+  }
+
+  .img3 {
+      width: 15%;
+      height: 65vh;
+      margin-top: 10%;
+      margin-right: 80px;
+  }
+
+  .list2 {
+      width: 100%;
+      display: flex;
+      height: 15vh;
+      gap: 1%;
+      background-color: black;
+      margin-top: 20%;
+  }
+
+  .about-sty {
+      margin-top: 3%;
+      align-items: center;
+      margin-left: 8%;
+  }

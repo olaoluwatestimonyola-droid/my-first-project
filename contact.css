@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ffffff;
+
+}
+
+body {
+    background-color: white;
+}
+
+.name-sty {
+    text-align: center;
+    color: #ca2c33;
+    font-size: 21px;
+    font-weight: 1000;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.content-sty {
+    width: 100%;
+    align-items: center;
+    display: flex;
+    height: 11vh;
+    justify-content: space-around;
+    background-color: #ca2c33;
+    margin-top: 10px;
+}
+
+
+.logo-sty {
+    width: 150px;
+}
+
+.banner-sty {
+    width: 100%;
+    height: 90%;
+}
+
+.list {
+    position: relative;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 100;
+    font-family: sans-serif;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+}
+
+.note-sty {
+    margin-right: 60px;
+}
+
+.but-sty {
+    width: 70px;
+    height: 30px;
+    border: none;
+    color: #ca2c33;
+    border-radius: 50px;
+}
+
+.body-sty {
+    width: 100%;
+    height: 80vh;
+}
+
+.Leave-sty {
+    margin-top: 60px;
+    font-size: 30px;
+    color: #ca2c33;
+    margin-left: 10%;
+}
+
+.nam-sty {
+    margin-top: 20px;
+    margin-left: 7%;
+    width: 28%;
+    height: 5vh;
+    border: none;
+    border-radius: 20px;
+    color: black;
+}
+
+.email-sty {
+    margin-top: 20px;
+    margin-left: 7%;
+    width: 28%;
+    height: 5vh;
+    border: none;
+    border-radius: 20px;
+    color: black;
+
+}
+
+.message-sty {
+    margin-top: 20px;
+    margin-left: 7%;
+    width: 28%;
+    height: 25vh;
+    border: none;
+    border-radius: 20px;
+    color: black;
+}
+
+.sub-sty {
+    font-size: 18px;
+    width: 30%;
+    height: 7vh;
+    text-align: center;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    background-color: #ca2c33;
+    margin-top: 25px;
+    margin-left: 6%;
+}
+
+.big-sty {
+    margin-left: 60%;
+}
+
+.hour-sty {
+    font-size: 25px;
+    color: #ca2c33;
+    margin-top: 10%;
+    margin-left: 5%;
+}
+
+.day-sty {
+    color: black;
+    margin-left: 5%;
+}
+
+.head-sty {
+    font-size: 15px;
+    color: black;
+    margin-left: 5%;
+}
+
+.street-sty {
+    color: black;
+    margin-left: 5%;
+}
+
+.num-sty {
+    font-size: 15px;
+    color: black;
+    margin-left: 5%;
+}
+
+.acc-sty {
+    color: black;
+    margin-left: 5%;
+}
+
+.mail-sty {
+    font-size: 15px;
+    color: black;
+    margin-left: 5%;
+}
+
+.com-sty {
+    color: black;
+    margin-left: 5%;
+}
+
+  .img1 {
+      width: 15%;
+      height: 65vh;
+      margin-left: 15%;
+      margin-top: 10%;
+  }
+
+  .img2 {
+      width: 25%;
+      margin-top: 10%;
+      height: 70vh;
+  }
+
+  .img3 {
+      width: 15%;
+      height: 65vh;
+      margin-top: 10%;
+      margin-right: 80px;
+  }
+
+  .list2 {
+      width: 100%;
+      display: flex;
+      height: 15vh;
+      gap: 1%;
+      background-color: black;
+      margin-top: 20%;
+  }
+
+  .about-sty {
+      margin-top: 3%;
+      align-items: center;
+      margin-left: 8%;
+  }
