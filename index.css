@@ -294,3 +294,7 @@
       align-items: center;
       margin-left: 8%;
   }
+
+  .about-sty a{
+    text-decoration: none;
+  }
